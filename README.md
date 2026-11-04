@@ -12,11 +12,11 @@ This sample demonstrates three template types supported by the Syncfusion Kanban
 
 Documentation:
 
-- Header Template: https://blazor.syncfusion.com/documentation/kanban/columns#header-template
-- Card Template: https://blazor.syncfusion.com/documentation/kanban/cards#template
-- Swimlane Template: https://blazor.syncfusion.com/documentation/kanban/swimlane#template
+- Header Template: https://help.syncfusion.com/gantt-sdk/blazor/kanban/columns#header-template
+- Card Template: https://help.syncfusion.com/gantt-sdk/blazor/kanban/cards#customizing-card-layout-with-templates
+- Swimlane Template: https://help.syncfusion.com/gantt-sdk/blazor/kanban/swimlane#template
 
-Online samples: https://blazor.syncfusion.com/demos/kanban/header-template?theme=bootstrap4
+Online samples: https://blazor.syncfusion.com/demos/kanban/header-template?theme=fluent2
 
 ## Features
 
@@ -26,22 +26,35 @@ Online samples: https://blazor.syncfusion.com/demos/kanban/header-template?theme
 
 ## Prerequisites
 
-- Visual Studio 2026 or Visual Studio 2022 17.14+
-- .NET 10 SDK
+- Visual Studio 2026 or Visual Studio Code
+- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
 
-## Run the project
+## How to run the project
 
-1. Clone the repository to a local folder.
-2. Open the `CustomizingKanbanSample` project in Visual Studio.
-3. Restore NuGet packages by rebuilding the solution or run `dotnet restore`.
-4. Build and run the project from Visual Studio.
+**Visual Studio 2026**
 
-Optional CLI commands:
+1. Clone or download this repository.
+2. Open the project file:
 
-```powershell
+   `CustomizingKanbanSample.csproj`
+
+3. Restore all NuGet packages.
+4. Build the project.
+5. Run the application using **Ctrl+F5**.
+
+**Visual Studio Code**
+
+1. Open the repository folder in Visual Studio Code.
+2. Open the integrated terminal.
+3. Navigate to the repository root.
+
+```bash
+cd how-to-customize-blazor-kanban-component-using-templates
 dotnet restore
-dotnet build
+dotnet run
 ```
+
+Open the URL displayed in the terminal after the application starts.
 
 ## Troubleshooting & support
 
