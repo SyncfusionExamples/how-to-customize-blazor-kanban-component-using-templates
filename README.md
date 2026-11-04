@@ -1,22 +1,22 @@
 # Customize the Blazor Kanban Component Using Templates
 
-A small Blazor sample showing how to customize the Syncfusion Kanban component with templates for headers, swimlanes, and cards. Use the examples in this project to learn how to inject custom markup and data bindings into Kanban UI elements.
+A small Blazor sample showing how to customize the Syncfusion [Blazor Kanban](https://www.syncfusion.com/gantt-sdk/blazor-kanban-board) component with templates for headers, swimlanes, and cards. Use the examples in this project to learn how to inject custom markup and data bindings into Kanban UI elements.
 
 ## Overview
 
 This sample demonstrates three template types supported by the Syncfusion Kanban component:
 
-- Header templates — customize column headers
-- Card templates — customize card appearance and data fields
-- Swimlane templates — customize swimlane row rendering
+- **Header templates** — customize column headers
+- **Card templates** — customize card appearance and data fields
+- **Swimlane templates** — customize swimlane row rendering
 
-Documentation:
+**Documentation**:
 
-- Header Template: https://help.syncfusion.com/gantt-sdk/blazor/kanban/columns#header-template
-- Card Template: https://help.syncfusion.com/gantt-sdk/blazor/kanban/cards#customizing-card-layout-with-templates
-- Swimlane Template: https://help.syncfusion.com/gantt-sdk/blazor/kanban/swimlane#template
+- **Header Template**: https://help.syncfusion.com/gantt-sdk/blazor/kanban/columns#header-template
+- **Card Template**: https://help.syncfusion.com/gantt-sdk/blazor/kanban/cards#customizing-card-layout-with-templates
+- **Swimlane Template**: https://help.syncfusion.com/gantt-sdk/blazor/kanban/swimlane#template
 
-Online samples: https://blazor.syncfusion.com/demos/kanban/header-template?theme=fluent2
+**Online samples**: https://blazor.syncfusion.com/demos/kanban/header-template?theme=fluent2
 
 ## Features
 
