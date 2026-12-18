@@ -1,47 +1,70 @@
 # Customize the Blazor Kanban Component Using Templates
 
-A small Blazor sample showing how to customize the Syncfusion Kanban component with templates for headers, swimlanes, and cards. Use the examples in this project to learn how to inject custom markup and data bindings into Kanban UI elements.
+A small Blazor sample showing how to customize the Syncfusion [Blazor Kanban](https://www.syncfusion.com/gantt-sdk/blazor-kanban-board) component with templates for headers, swimlanes, and cards. Use the examples in this project to learn how to inject custom markup and data bindings into Kanban UI elements.
 
 ## Overview
 
-This sample demonstrates three template types supported by the Syncfusion Kanban component:
+This sample demonstrates three template types supported by the Syncfusion Blazor Kanban component:
 
-- Header templates — customize column headers
-- Card templates — customize card appearance and data fields
-- Swimlane templates — customize swimlane row rendering
-
-Documentation:
-
-- Header Template: https://blazor.syncfusion.com/documentation/kanban/columns#header-template
-- Card Template: https://blazor.syncfusion.com/documentation/kanban/cards#template
-- Swimlane Template: https://blazor.syncfusion.com/documentation/kanban/swimlane#template
-
-Online samples: https://blazor.syncfusion.com/demos/kanban/header-template?theme=bootstrap4
+- **Header templates** - Customize column headers
+- **Card templates** - Customize card appearance and data fields
+- **Swimlane templates** - Customize swimlane row rendering
 
 ## Features
 
-- Demonstrates `HeaderTemplate`, `CardTemplate`, and `SwimlaneTemplate` usage
-- Examples of data-binding within templates
-- Guidance on combining templates with drag/drop and board configuration
+- **Custom card templates** - Demonstrates how to customize Kanban cards using templates to display rich and personalized content.
+- **Enhanced card presentation** - Displays additional information such as images, priorities, categories, assignees, and status indicators within each card.
+- **Template-based customization** - Replaces the default card layout with fully customized UI elements tailored to business requirements.
+- **Rich data visualization** - Presents task details in a visually appealing and easy-to-understand format.
+- **Flexible layout design** - Allows developers to create unique Kanban board experiences through custom template structures.
+- **Dynamic data binding** - Binds template content to underlying data sources and updates card information dynamically.
+- **Improved user experience** - Makes task management more intuitive by surfacing important information directly on cards.
+- **Responsive Kanban interface** - Ensures customized card layouts adapt seamlessly across desktop, tablet, and mobile devices.
+- **Syncfusion Kanban integration** - Showcases template customization capabilities available in the Syncfusion Blazor Kanban component.
 
 ## Prerequisites
 
-- Visual Studio 2022 (or later)
-- The .NET SDK required by the solution
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## Run the project
+## How to run the project
 
-1. Clone the repository to a local folder.
-2. Open the solution in Visual Studio 2022.
-3. Restore NuGet packages by rebuilding the solution or run `dotnet restore`.
-4. Build and run the project from Visual Studio.
+**Visual Studio 2026**:
 
-Optional CLI commands:
+* Checkout this project to a location in your disk.
+* Open the project (`CustomizingKanbanSample.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-```powershell
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `CustomizingKanbanSample.csproj` file is located.
+* Restore the project dependencies:
+
+```bash
 dotnet restore
-dotnet build
 ```
+
+* Run the application:
+
+```bash
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
+
+## References
+
+**Documentation**:
+
+- **Header Template**: https://help.syncfusion.com/gantt-sdk/blazor/kanban/columns#header-template
+- **Card Template**: https://help.syncfusion.com/gantt-sdk/blazor/kanban/cards#customizing-card-layout-with-templates
+- **Swimlane Template**: https://help.syncfusion.com/gantt-sdk/blazor/kanban/swimlane#template
+
+**Online example**: https://blazor.syncfusion.com/demos/kanban/header-template?theme=fluent2
 
 ## Troubleshooting & support
 
